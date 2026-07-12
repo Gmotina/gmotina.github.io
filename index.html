@@ -33,12 +33,13 @@
 </script>
 <style>
   :root {
-    --bg: #eef0f2;
-    --surface: #ffffff;
+    --bg: #26282b;
+    --surface: #323538;
     --ink: #101214;
-    --text: #16181b;
-    --muted: #4d5359;
-    --border: #d3d7da;
+    --heading: #f4f4f3;
+    --text: #e9eaeb;
+    --muted: #a6abb1;
+    --border: #3d4044;
     --accent: #ff4d00;
     --accent-dark: #d64100;
     --display: 'Arial Black', 'Segoe UI', system-ui, sans-serif;
@@ -129,7 +130,7 @@
   }
   .btn i { display: inline-block; transform: skewX(8deg); font-style: normal; }
   .btn:hover { background: var(--accent-dark); }
-  .btn:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+  .btn:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
   .btn-row { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; }
 
   /* Hero — ливрея с косыми полосами */
@@ -168,7 +169,7 @@
     line-height: 1.08;
     text-transform: uppercase;
     letter-spacing: -0.5px;
-    color: var(--ink);
+    color: var(--heading);
     margin-bottom: 18px;
   }
   .hero h1 em { font-style: italic; color: var(--accent); }
@@ -188,7 +189,7 @@
     font-size: 30px;
     text-transform: uppercase;
     text-align: center;
-    color: var(--ink);
+    color: var(--heading);
     margin-bottom: 44px;
   }
   .section-title::after {
@@ -301,7 +302,7 @@
     font-weight: 900;
     font-size: 26px;
     text-transform: uppercase;
-    color: var(--ink);
+    color: var(--heading);
     margin-bottom: 14px;
   }
   .pricing-card p {
@@ -330,9 +331,9 @@
     letter-spacing: 2px;
     text-transform: uppercase;
   }
-  .contact-item strong { color: var(--ink); font-size: 17px; }
+  .contact-item strong { color: var(--heading); font-size: 17px; }
   .contact-item a {
-    color: var(--ink);
+    color: var(--heading);
     text-decoration: none;
     font-size: 17px;
     font-weight: 800;
@@ -380,7 +381,7 @@
     padding: 20px;
   }
   .map-fallback p { color: var(--muted); font-size: 15px; }
-  .map-fallback a { color: var(--accent-dark); font-weight: 700; }
+  .map-fallback a { color: var(--accent); font-weight: 700; }
   .map iframe {
     position: relative;
     z-index: 1;
